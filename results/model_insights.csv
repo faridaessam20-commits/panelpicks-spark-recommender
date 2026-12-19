@@ -1,0 +1,7 @@
+model_key,model,median_ratings_of_recommended,share_top50_popular,share_continues_series,hits,share_of_hits_continuing_series
+popularity,Popularity,10050,1.0,0.02574,887,0.21645997745208567
+item_cf,Item-based CF,921,0.17832,0.3236,4252,0.4706020696142992
+als,ALS (MF),8,6e-05,0.00058,29,0.1724137931034483
+content,Content-based (TF-IDF),826,0.11646,0.22174,3439,0.457981971503344
+als_implicit,"ALS implicit (MF, ranking)",1479,0.20668,0.18894,3731,0.42133476279817744
+hybrid,Hybrid (CF + ALS + content),1162,0.18814,0.29378,4404,0.4543596730245232

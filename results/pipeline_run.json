@@ -1,0 +1,118 @@
+{
+  "stages": {
+    "ingest": {
+      "raw_interactions": 7347630,
+      "raw_books": 89411,
+      "raw_authors": 829529,
+      "wall_seconds": 171.8
+    },
+    "clean": {
+      "ratings_before_kcore": 4503433,
+      "ratings": 4130080,
+      "users": 100463,
+      "items": 35682,
+      "density_pct": 0.11521343696202417,
+      "wall_seconds": 130.1
+    },
+    "eda": {
+      "wall_seconds": 19.5
+    },
+    "split": {
+      "train": 3340045,
+      "test": 788411,
+      "eval_users": 5000,
+      "users_with_relevant_test": 90949,
+      "wall_seconds": 9.5
+    },
+    "tune": {
+      "best": {
+        "als": {
+          "rank": 48,
+          "regParam": 0.15
+        },
+        "als_implicit": {
+          "signal": "liked",
+          "rank": 128,
+          "regParam": 0.1,
+          "alpha": 20.0
+        },
+        "hybrid": {
+          "item_cf": 0.6,
+          "als_implicit": 0.4,
+          "content": 0.0
+        }
+      },
+      "wall_seconds": 2607.7
+    },
+    "train": {
+      "wall_seconds": 1255.0
+    },
+    "app": {
+      "cf_pairs": 631000,
+      "content_pairs": 1067310,
+      "als_items": 35370,
+      "wall_seconds": 796.9
+    }
+  },
+  "spark_version": "3.5.6",
+  "master": "local[*]",
+  "total_seconds": 796.9,
+  "timings": [
+    {
+      "stage": "app.cf_neighbours",
+      "seconds": 1.7
+    },
+    {
+      "stage": "app.content_neighbours",
+      "seconds": 70.9
+    },
+    {
+      "stage": "app.als_factors",
+      "seconds": 714.07
+    },
+    {
+      "stage": "app.item_tags",
+      "seconds": 9.97
+    }
+  ],
+  "cpu_count": 8,
+  "driver_memory": "4g",
+  "timings_by_stage": {
+    "ingest.interactions": 148.78,
+    "ingest.books": 18.8,
+    "ingest.authors": 4.23,
+    "clean.works": 1.31,
+    "clean.ratings": 65.9,
+    "clean.items": 62.6,
+    "eda": 19.46,
+    "split.temporal": 8.48,
+    "split.eval_users": 0.61,
+    "tune.validation_split": 8.46,
+    "tune.als_explicit": 452.54,
+    "tune.als_implicit": 1822.08,
+    "tune.hybrid": 324.59,
+    "model.popularity.fit": 0.5,
+    "model.popularity.predict_ratings": 3.42,
+    "model.popularity.recommend": 7.84,
+    "model.item_cf.fit": 122.96,
+    "model.item_cf.predict_ratings": 52.49,
+    "model.item_cf.recommend": 23.26,
+    "model.als.fit": 117.93,
+    "model.als.predict_ratings": 8.04,
+    "model.als.recommend": 43.21,
+    "model.content.fit": 21.86,
+    "model.content.predict_ratings": 47.14,
+    "model.content.recommend": 33.96,
+    "model.als_implicit.fit": 681.58,
+    "model.als_implicit.predict_ratings": 0.0,
+    "model.als_implicit.recommend": 21.63,
+    "model.hybrid.fit": 0.0,
+    "model.hybrid.predict_ratings": 0.0,
+    "model.hybrid.recommend": 22.94,
+    "export.dashboard": 12.43,
+    "app.cf_neighbours": 1.7,
+    "app.content_neighbours": 70.9,
+    "app.als_factors": 714.07,
+    "app.item_tags": 9.97
+  }
+}
