@@ -1,0 +1,3 @@
+{
+  "note": "Measured in an earlier run on a team laptop with 16 CPU cores, with the same code and the same explicit ALS settings (rank 48, regParam 0.15). Implicit ALS and the hybrid were added or re-tuned later, so they are not included. The model comparison table comes from a different machine (8 cores, 4 GB of Spark memory), so its times cannot be compared with these."
+}
