@@ -64,19 +64,21 @@ In **Inky's Comic Shop** you choose comics you like and get recommendations at o
 | `notebooks/` | The whole project in one notebook, with its outputs |
 | `dashboard/`, `shop/` | The two Streamlit apps |
 | `results/` | Final scores and the small files that the apps read |
-| `docs/` | An explanation of each part, with likely questions |
+| `docs/` | An explanation of each part, with likely questions, and [who presents what](docs/presentation_plan.md) |
 | `report/` | Report and presentation |
 
 ## Team
 
-| Name | GitHub | Part | Explanation |
-|---|---|---|---|
-| _name_ | _username_ | Evaluation, model comparison and repository | [docs/6_evaluation.md](docs/6_evaluation.md) |
-| _name_ | _username_ | Data loading, cleaning, exploration and split | [docs/1_data_preparation.md](docs/1_data_preparation.md) |
-| _name_ | _username_ | Popularity and item-based CF | [docs/2_popularity_and_item_cf.md](docs/2_popularity_and_item_cf.md) |
-| _name_ | _username_ | Content-based and hybrid | [docs/3_content_based_and_hybrid.md](docs/3_content_based_and_hybrid.md) |
-| _name_ | _username_ | ALS, tuning and performance | [docs/4_als_and_performance.md](docs/4_als_and_performance.md) |
-| _name_ | _username_ | Dashboard and comic shop | [docs/5_dashboard.md](docs/5_dashboard.md) |
+Each member is responsible for one part and presents it: see [docs/presentation_plan.md](docs/presentation_plan.md).
+
+| Person | Name | GitHub | Part | Explanation |
+|---|---|---|---|---|
+| 6 | _name_ | _username_ | Evaluation, model comparison and repository | [docs/6_evaluation.md](docs/6_evaluation.md) |
+| 1 | _name_ | _username_ | Data loading, cleaning, exploration and split | [docs/1_data_preparation.md](docs/1_data_preparation.md) |
+| 2 | _name_ | _username_ | Popularity, item-based CF and performance | [docs/2_popularity_and_item_cf.md](docs/2_popularity_and_item_cf.md) |
+| 3 | _name_ | _username_ | Content-based and hybrid | [docs/3_content_based_and_hybrid.md](docs/3_content_based_and_hybrid.md) |
+| 4 | _name_ | _username_ | ALS and tuning | [docs/4_als_and_tuning.md](docs/4_als_and_tuning.md) |
+| 5 | _name_ | _username_ | Dashboard and comic shop | [docs/5_dashboard.md](docs/5_dashboard.md) |
 
 ## Dataset
 

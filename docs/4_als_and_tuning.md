@@ -1,6 +1,6 @@
-# ALS, tuning and performance
+# ALS and tuning
 
-Files: `src/panelpicks/models/als.py`, `tuning.py`, `scalability.py`
+Files: `src/panelpicks/models/als.py`, `tuning.py`
 
 ## ALS
 
@@ -13,17 +13,12 @@ ALS gives each reader and each work a short list of hidden factors. Their produc
 
 ## Tuning
 
-The newest 10% of the training ratings were used as validation data. The test set was never used. Tuning raised implicit ALS from 0.154 to 0.191.
+All settings were chosen on validation data: the newest 10% of each reader's training ratings. The test set was never used.
 
-## Performance
-
-| Test | Result |
-|---|---|
-| 4.3 times more ratings | Item-based CF takes 3.2 times longer, explicit ALS training 2.7 times |
-| 1 core to 16 cores | ALS training goes from 800 s to 122 s, 6.6 times faster |
-| Raw JSON to Parquet | The same query goes from 16.9 s to 2.1 s |
-
-These were measured on a laptop with 16 cores. The time column in the model comparison comes from a different machine with 8 cores, so do not mix them.
+* Explicit ALS: rank 16 or 48, regParam 0.05, 0.15 or 0.25. Best: rank 48 and 0.15 (validation RMSE 0.762).
+* Implicit ALS: all ratings or liked only, alpha 1, 5 or 20 at rank 64, then rank 128. Best: liked only, alpha 20, rank 128 (validation NDCG@10 0.215, against 0.184 at rank 64).
+* Ranking was tuned on 2,000 validation readers. Tuning took about 43 minutes.
+* Tuning raised implicit ALS on the test from 0.154 to 0.191.
 
 ## Likely questions
 
@@ -31,6 +26,8 @@ These were measured on a laptop with 16 cores. The time column in the model comp
 
 **Is its RMSE much better than simple averages?** No: 0.779 against 0.788.
 
-**Why is 16 cores not 16 times faster?** The cores must exchange data between steps, and some work cannot be split.
+**What does alpha do?** It sets how much more a liked work counts than a work the reader never touched.
 
-**Could more tuning help?** Probably. The best implicit settings were the largest rank and alpha that we tried, but a larger rank also takes much longer.
+**Why not tune on the test set?** Then the test would no longer measure how the model does on new data.
+
+**Could more tuning help?** Probably. The best rank was the largest we tried, but a larger rank also takes much longer.
