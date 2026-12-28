@@ -73,12 +73,12 @@ Each member is responsible for one part and presents it: see [docs/presentation_
 
 | Person | Name | GitHub | Part | Explanation |
 |---|---|---|---|---|
-| 6 | _name_ | _username_ | Evaluation, model comparison and repository | [docs/6_evaluation.md](docs/6_evaluation.md) |
-| 1 | _name_ | _username_ | Data loading, cleaning, exploration and split | [docs/1_data_preparation.md](docs/1_data_preparation.md) |
-| 2 | _name_ | _username_ | Popularity, item-based CF and performance | [docs/2_popularity_and_item_cf.md](docs/2_popularity_and_item_cf.md) |
-| 3 | _name_ | _username_ | Content-based and hybrid | [docs/3_content_based_and_hybrid.md](docs/3_content_based_and_hybrid.md) |
-| 4 | _name_ | _username_ | ALS and tuning | [docs/4_als_and_tuning.md](docs/4_als_and_tuning.md) |
-| 5 | _name_ | _username_ | Dashboard and comic shop | [docs/5_dashboard.md](docs/5_dashboard.md) |
+| 6 | Farida Essam | [faridaessam20-commits](https://github.com/faridaessam20-commits) | Evaluation, model comparison and repository | [docs/6_evaluation.md](docs/6_evaluation.md) |
+| 1 | Ahmed Khalid | [AhmedKhaled20048](https://github.com/AhmedKhaled20048) | Data loading, cleaning, exploration and split | [docs/1_data_preparation.md](docs/1_data_preparation.md) |
+| 2 | Sameh Usama | [samehusama265](https://github.com/samehusama265) | Popularity, item-based CF and performance | [docs/2_popularity_and_item_cf.md](docs/2_popularity_and_item_cf.md) |
+| 3 | Nada Essam | [nadda2005](https://github.com/nadda2005) | Content-based and hybrid | [docs/3_content_based_and_hybrid.md](docs/3_content_based_and_hybrid.md) |
+| 4 | Mariam Hamed | [Mariam-salem1](https://github.com/Mariam-salem1) | ALS and tuning | [docs/4_als_and_tuning.md](docs/4_als_and_tuning.md) |
+| 5 | Yasmine Zein Eldin | [YasmineZein](https://github.com/YasmineZein) | Dashboard and comic shop | [docs/5_dashboard.md](docs/5_dashboard.md) |
 
 ## Dataset
 
